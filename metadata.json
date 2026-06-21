@@ -1,0 +1,6 @@
+{
+  "name": "Brandstack Poster Maker",
+  "description": "Generate highly professional business and corporate posters with modular layouts, custom styling options, and high-quality downloadable outputs",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
